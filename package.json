@@ -35,7 +35,7 @@
     "ember-cli-deploy-plugin": "^0.2.9",
     "fs-extra": "^10.0.0",
     "rsvp": "^4.8.5",
-    "tar": "^6.1.11"
+    "tar": "^8.1.6"
   },
   "devDependencies": {
     "@release-it-plugins/lerna-changelog": "^5.0.0",
@@ -50,7 +50,7 @@
     "release-it": "^15.5.0"
   },
   "engines": {
-    "node": "14.* || 16.* || >= 18"
+    "node": ">= 22"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org"
